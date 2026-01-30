@@ -11,6 +11,18 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        health: {
+          red: '#FF3B30',
+          orange: '#FF9500',
+          green: '#34C759',
+          blue: '#007AFF',
+          purple: '#AF52DE',
+          pink: '#FF2D55',
+          teal: '#5AC8FA',
+        },
+      },
+      fontFamily: {
+        sans: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
       },
     },
   },
